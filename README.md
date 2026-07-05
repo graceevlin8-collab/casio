@@ -1,2 +1,4 @@
  **ABSTRACT**
+
+ 
  This project implements a temperature-controlled servo mechanism driven by Pulse Width Modulation (PWM) and a continuous transmitter system. A temperature sensor monitors ambient temperature, and based on predefined thresholds, the servo rotates accordingly: remaining still within a baseline range, rotating to 90 degrees at a mid-level threshold, and fully opening at a higher threshold. Simultaneously, a transmitter continuously sends status messages. When the servo reaches 180 degrees, the transmitter switches to sending a "STOP" signal continuously. This system is designed and simulated using Microchip Studio and Simulink. The integration of real-time control and simulation enables precise actuation and reliable status communication, making it ideal for automated climate control, safety systems, and embedded applications.
